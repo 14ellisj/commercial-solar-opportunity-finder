@@ -1,0 +1,6 @@
+You do not need to put anything in this folder for YouTube or Vimeo videos.
+
+The simplest method is to upload the two videos to YouTube as Unlisted, then paste their links into script.js.
+
+If you later want to self-host MP4 files, add them to this folder and use their relative paths in script.js, for example:
+scanner: "assets/scanner-walkthrough.mp4"
